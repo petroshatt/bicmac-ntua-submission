@@ -1,0 +1,22 @@
+# Pinned dependencies (Python 3.12).
+acvl-utils==0.2.6
+batchgeneratorsv2==0.3.2
+SimpleITK==2.5.3
+nibabel==5.4.2
+numpy==2.3.5
+scipy==1.15.3
+scikit-image==0.26.0
+scikit-learn
+pandas
+tqdm
+einops
+yacs
+matplotlib
+seaborn
+graphviz
+dicom2nifti
+requests
+imagecodecs
+tifffile
+dynamic-network-architectures @ git+https://github.com/Phyrise/dynamic-network-architectures.git@144be6a3f871472d923e84c2fe1b390d1b991bde
+batchgenerators @ git+https://github.com/Phyrise/batchgenerators.git@d5b6043d95314e12c3c91a2e95e9f705bc5f5721

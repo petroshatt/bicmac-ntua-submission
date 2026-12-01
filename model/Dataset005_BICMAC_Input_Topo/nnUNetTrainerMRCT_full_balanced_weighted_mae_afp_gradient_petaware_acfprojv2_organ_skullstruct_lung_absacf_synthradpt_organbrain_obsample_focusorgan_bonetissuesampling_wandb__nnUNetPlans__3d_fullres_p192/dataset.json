@@ -1,0 +1,18 @@
+{
+    "channel_names": {
+        "0": "nacpet",
+        "1": "mri_combined_in_phase",
+        "2": "mri_combined_out_phase",
+        "3": "topogram"
+    },
+    "labels": {
+        "background": 0,
+        "foreground": 1
+    },
+    "numTraining": 72,
+    "file_ending": ".nii.gz",
+    "name": "Dataset005_BICMAC_Input_Topo",
+    "description": "BIC-MAC nnUNet_translation dataset + broadcast topogram (ch3).",
+    "reference": "BIC-MAC Challenge",
+    "release": "0.1"
+}

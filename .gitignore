@@ -1,0 +1,15 @@
+# Model weights are not released
+*.pth
+*.pt
+*.ckpt
+
+# Data / outputs
+*.nii
+*.nii.gz
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/

@@ -1,5 +1,7 @@
 # BIC-MAC Challenge – NTUA (dr02): inference code
 
+**Paper:** [Anatomical and Physical Supervision for CT-less PET Attenuation Correction: BIC-MAC 2026 Challenge](https://arxiv.org/abs/2608.15721) (arXiv:2608.15721)
+
 Inference code for our BIC-MAC submission: synthetic CT from NAC-PET, MRI (in/out phase) and CT topogram.
 Training code is not included. **Model weights are not released.**
 
@@ -58,4 +60,14 @@ and [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) (Apache-2.0, see `nnUNet_trans
 
 ## Citation
 
-<!-- TODO: challenge paper -->
+```bibtex
+@misc{chatzitoulousis2026anatomicalphysicalsupervisionctless,
+      title={Anatomical and Physical Supervision for CT-less PET Attenuation Correction: BIC-MAC 2026 Challenge},
+      author={Petros Chatzitoulousis and George K. Matsopoulos},
+      year={2026},
+      eprint={2608.15721},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2608.15721},
+}
+```

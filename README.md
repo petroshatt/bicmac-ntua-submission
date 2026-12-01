@@ -1,4 +1,4 @@
-# BIC-MAC Challenge – NTUA (dr02): inference code
+# BIC-MAC Challenge – NTUA: inference code
 
 **Paper:** [Anatomical and Physical Supervision for CT-less PET Attenuation Correction: BIC-MAC 2026 Challenge](https://arxiv.org/abs/2608.15721) (arXiv:2608.15721)
 
@@ -34,11 +34,11 @@ Writes `/data/output/ct.nii.gz` (HU, same grid as `nacpet.nii.gz`).
 Docker:
 
 ```bash
-docker build -t bicmac-ntua-dr02 .
+docker build -t bicmac-ntua .
 docker run --rm --gpus all \
   -v /path/to/features:/data/features:ro \
   -v /path/to/output:/data/output \
-  bicmac-ntua-dr02
+  bicmac-ntua
 ```
 
 Local:
